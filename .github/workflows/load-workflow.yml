@@ -5,7 +5,7 @@ on:
 
 jobs:
   scale-test:
-    runs-on: org-runners
+    runs-on: org-wide
 
     strategy:
       fail-fast: false
